@@ -1,0 +1,17 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Веса модели (КРИТИЧЕСКИ ВАЖНО!)
+my_qwen_final/
+*.bin
+*.safetensors
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Файлы редакторов
+.vscode/
+.idea/
